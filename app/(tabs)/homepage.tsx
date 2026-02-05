@@ -13,25 +13,25 @@ export default function HomePage() {
       id: 1,
       judul: "Laskar Pelangi",
       kategori: "Novel",
-      gambar: "https://via.placeholder.com/150x200/083A6F/FFFFFF?text=Laskar+Pelangi",
+      gambar: "https://cdn.gramedia.com/uploads/items/9789793062792_New-Edition-Laskar-Pelangi.jpg",
     },
     {
       id: 2,
       judul: "Bumi Manusia",
       kategori: "Sejarah",
-      gambar: "https://via.placeholder.com/150x200/083A6F/FFFFFF?text=Bumi+Manusia",
+      gambar: "https://down-id.img.susercontent.com/file/2a9c1484553a21ac8e1ef8cb27ed0085_tn.webp",
     },
     {
       id: 3,
       judul: "Harry Potter",
       kategori: "Fantasi",
-      gambar: "https://via.placeholder.com/150x200/083A6F/FFFFFF?text=Harry+Potter",
+      gambar: "https://img1.od-cdn.com/ImageType-400/3450-1/%7B61D4E042-B1A6-40CC-8B9A-36933D6B4E75%7DIMG400.JPG",
     },
     {
       id: 4,
       judul: "Pemrograman Web",
       kategori: "Teknologi",
-      gambar: "https://via.placeholder.com/150x200/083A6F/FFFFFF?text=Web+Programming",
+      gambar: "https://elexmedia.s3.amazonaws.com/product/9786020264691.jpg",
     },
   ];
 
